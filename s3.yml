@@ -1,6 +1,6 @@
-
 AWSTemplateFormatVersion: '2010-09-09'
-Description: Create an S3 Bucket
+
+Description: Create S3 Bucket using CloudFormation Git Sync
 
 Resources:
   MyS3Bucket:
@@ -16,4 +16,5 @@ Resources:
 
 Outputs:
   S3BucketName:
+    Description: Created S3 Bucket Name
     Value: !Ref MyS3Bucket
